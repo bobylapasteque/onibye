@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>Merci à Bientôt !</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      background: #fff;
+      height: 100vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      font-family: "Trebuchet MS", sans-serif;
+    }
+
+    /* Logo tournant */
+    .logo {
+      width: 200px;
+      height: 200px;
+      border-radius: 50%;
+      animation: spin 8s linear infinite;
+    }
+
+    @keyframes spin {
+      from { transform: rotate(0deg); }
+      to { transform: rotate(360deg); }
+    }
+
+    /* Texte */
+    .text {
+      margin-top: 40px;
+      font-size: 28px;
+      color: #a40000;
+      font-weight: bold;
+      text-shadow: 0 0 10px rgba(164, 0, 0, 0.3);
+    }
+  </style>
+</head>
+<body>
+  <img src="logo.png" class="logo" alt="Logo OniToNeko">
+  <div class="text">Merci à Bientôt !</div>
+</body>
+</html>
